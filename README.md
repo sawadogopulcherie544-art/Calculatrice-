@@ -2,7 +2,7 @@
 
 Une calculatrice simple réalisée en HTML, CSS et JavaScript vanilla.
 
-![Aperçu de la calculatrice](CalculatriceImage.png)
+![Aperçu de la calculatrice](Calculatrice.png)
 
 ## Fonctionnalités
 
